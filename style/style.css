@@ -1,0 +1,37 @@
+/* css/style.css */
+/* Additional CSS for animations */
+section {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease-out;
+}
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.nav-links a.active {
+    color: #333 !important;
+    border-bottom: 2px solid #333;
+}
+/* Lightbox active class */
+#lightbox.active {
+    display: flex;
+}
+.gallery-item {
+    position: relative;
+    width: fit-content;
+}
+.gallery-caption {
+    transition: transform 0.3s ease;
+}
+.gallery-item:hover .gallery-caption {
+    transform: translateY(0);
+}
+/* FAQ accordion styles */
+.faq-item details summary {
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.faq-item details summary:hover {
+    background-color: #f0f0f0;
+}
